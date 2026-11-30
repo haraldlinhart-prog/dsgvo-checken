@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen</title>
+<meta name="description" content="Google Fonts im Quelltext finden: Mit Strg+U nach fonts.googleapis.com und fonts.gstatic.com suchen, Treffer zuordnen und im Netzwerk-Tab gegenprüfen.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen">
+<meta property="og:description" content="Google Fonts im Quelltext finden: Mit Strg+U nach fonts.googleapis.com und fonts.gstatic.com suchen, Treffer zuordnen und im Netzwerk-Tab gegenprüfen.">
+<meta property="og:url" content="https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e">
+<meta property="og:site_name" content="dsgvo-checken.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b0d12a6cd0e78.83842572.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b0d12a6cd0e78.83842572.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen","description":"Google Fonts im Quelltext finden: Mit Strg+U nach fonts.googleapis.com und fonts.gstatic.com suchen, Treffer zuordnen und im Netzwerk-Tab gegenprüfen.","inLanguage":"de","datePublished":"2026-11-30T06:07:37.852Z","dateModified":"2026-11-30T06:07:37.852Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e"},"url":"https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e","image":"https://video.pan21.com/blog-images/img_6b0d12a6cd0e78.83842572.jpg","author":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"},"publisher":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen","itemListElement":[{"@type":"ListItem","position":1,"name":"dsgvo-checken.de","item":"https://www.dsgvo-checken.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.dsgvo-checken.de/blog"},{"@type":"ListItem","position":3,"name":"Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen","item":"https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.dsgvo-checken.de/">&larr; Zurück zu dsgvo-checken.de</a>
+<h1>Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen</h1>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b0d12a6cd0e78.83842572.jpg" alt="Google Fonts im Quelltext finden: Treffer aufspüren und der richtigen Einbindung zuordnen" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Ob Ihre Website Schriften von Google-Servern nachlädt, lässt sich ohne Spezialsoftware herausfinden. Ein Browser genügt. Diese Anleitung zeigt, wie Sie Google Fonts im Quelltext finden, die Treffer einer konkreten Einbindung zuordnen und das Ergebnis im Netzwerk-Tab der Entwicklertools gegenprüfen. Die rechtliche Einordnung (Stichwort IP-Adresse und Urteile) behandeln andere Artikel ausführlich, hier geht es um die Technik.</p>
+
+<h2>Schritt 1: Den Quelltext im Browser öffnen</h2>
+<p>Rufen Sie die zu prüfende Seite auf. Drücken Sie unter Windows und Linux <strong>Strg+U</strong>, auf dem Mac meist <strong>Cmd+Option+U</strong>. Es öffnet sich ein neuer Tab mit dem HTML-Code, den der Server ausliefert. Alternativ tippen Sie vor die Adresse <code>view-source:</code>.</p>
+<p>Wichtig: Prüfen Sie nicht nur die Startseite. Unterseiten, Blogbeiträge oder Seiten mit eingebetteten Formularen können andere Vorlagen und damit andere Einbindungen nutzen.</p>
+
+<h2>Schritt 2: Nach den typischen Adressen suchen</h2>
+<p>Öffnen Sie mit <strong>Strg+F</strong> die Suche und geben Sie nacheinander ein:</p>
+<ul>
+<li><code>fonts.googleapis.com</code> – hier liegt das Stylesheet, das die Schriftdefinitionen enthält.</li>
+<li><code>fonts.gstatic.com</code> – hier liegen die eigentlichen Schriftdateien. Die Adresse taucht im Quelltext oft als <code>preconnect</code>-Hinweis auf.</li>
+<li>Zusätzlich lohnt ein Suchlauf nach <code>googleapis</code> und <code>gstatic</code>, falls die Adresse leicht abweichend geschrieben ist.</li>
+</ul>
+<p>Gibt es keinen Treffer, ist das ein gutes Zeichen, aber noch kein Beweis. Denn der Quelltext zeigt nur das ursprüngliche HTML. Was später per CSS oder JavaScript nachgeladen wird, steht dort womöglich nicht. Deshalb folgt Schritt 4.</p>
+
+<h2>Schritt 3: Treffer zuordnen</h2>
+<p>Entscheidend ist, <em>wie</em> die Adresse im Code steht. Daran erkennen Sie, wo Sie ansetzen müssen.</p>
+
+<h3>Das link-Tag im Head-Bereich</h3>
+<p>Der klassische Fall sieht so aus: Ein <code>&lt;link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=…"&gt;</code> steht im <code>&lt;head&gt;</code>. Meist wurde er von Hand eingefügt oder vom Theme ausgegeben. Der Parameter <code>family=</code> verrät, welche Schriften angefordert werden.</p>
+
+<h3>@import in einer CSS-Datei oder einem style-Block</h3>
+<p>Steht die Adresse in der Form <code>@import url(…)</code>, ist die Einbindung im Stylesheet versteckt. Im HTML-Quelltext finden Sie sie nur, wenn der Block direkt in der Seite steht. Sonst klicken Sie im Quelltext auf die verlinkten CSS-Dateien (die Links sind anklickbar) und durchsuchen diese ebenfalls mit Strg+F. Auch <code>@font-face</code>-Regeln mit <code>src: url(https://fonts.gstatic.com/…)</code> gehören dazu.</p>
+
+<h3>Theme- oder Plugin-Einbindung</h3>
+<p>Verrät der Pfad im Quelltext etwas wie <code>/wp-content/themes/…</code> oder <code>/wp-content/plugins/…</code>, stammt die Einbindung aus einem Theme oder Plugin. Oft erkennt man das auch an einer ID im Tag, etwa <code>id="…-google-fonts-css"</code>. Typische Verursacher sind Theme-Optionen für Typografie, Page-Builder, Slider oder Formular-Plugins. Hier hilft meist eine Einstellung im Theme oder Plugin statt einer Änderung am Code. Beachten Sie, dass Kindthemes und Updates manuelle Eingriffe überschreiben können.</p>
+
+<h3>Eingebettete Inhalte und Skripte</h3>
+<p>Treffer können auch aus Skripten stammen, etwa von eingebetteten Karten, Videos oder Tag-Manager-Containern. Dann steht die Adresse nicht im eigenen Code, sondern wird erst beim Ausführen geladen. Das führt zum Netzwerk-Tab.</p>
+
+<h2>Schritt 4: Mit dem Netzwerk-Tab gegenprüfen</h2>
+<p>Der Quelltext zeigt, was im HTML steht. Der Netzwerk-Tab zeigt, was der Browser tatsächlich anfragt.</p>
+<ol>
+<li>Öffnen Sie die Entwicklertools mit <strong>F12</strong> (oder Strg+Umschalt+I) und wechseln Sie zum Reiter <strong>Netzwerk</strong> (englisch „Network“).</li>
+<li>Laden Sie die Seite bei geöffnetem Tab neu, am besten mit Strg+Umschalt+R, damit nicht aus dem Cache geladen wird.</li>
+<li>Tippen Sie ins Filterfeld <code>googleapis</code> und danach <code>gstatic</code>. Alternativ filtern Sie auf den Typ „Font“.</li>
+<li>Gibt es Zeilen, wurde tatsächlich bei Google angefragt. Ein Klick darauf zeigt unter „Initiator“, welche Datei oder welches Skript die Anfrage ausgelöst hat.</li>
+</ol>
+<p>Der Initiator ist der Schlüssel zur Zuordnung: Verweist er auf eine CSS-Datei, suchen Sie dort nach @import oder @font-face. Verweist er auf ein Skript, liegt die Ursache in diesem Skript oder dem dazugehörigen Plugin.</p>
+
+<h3>Typische Stolperfallen bei der Prüfung</h3>
+<ul>
+<li><strong>Cache:</strong> Ein vorgeladener Stand kann Anfragen verbergen. Cache leeren oder ein privates Fenster nutzen.</li>
+<li><strong>Einwilligungsbanner:</strong> Manche Einbindungen laden erst nach Zustimmung. Prüfen Sie daher beide Zustände: vor und nach dem Klick im Banner.</li>
+<li><strong>Erweiterungen:</strong> Werbeblocker können Anfragen unterdrücken. Testen Sie ohne Erweiterungen.</li>
+<li><strong>Weitere Seiten:</strong> Stichproben auf Unterseiten und in verschiedenen Vorlagen sind sinnvoll.</li>
+</ul>
+
+<h2>Was nach dem Fund zu tun ist</h2>
+<p>Haben Sie eine Einbindung gefunden, entscheidet die Zuordnung über den Weg: Ein manuell gesetzter Link wird entfernt oder ersetzt, eine Theme-Option wird umgestellt, ein Plugin-Eintrag deaktiviert. Die gängige Alternative ist, die Schriften auf dem eigenen Server bereitzustellen; wie das geht, beschreibt der Beitrag <a href="https://www.dsgvo-checken.de/blog/google-fonts-selbst-hosten-schritt-fur-schritt-vom-google-server-zur-e">Google Fonts selbst hosten</a>. Nutzen Sie einen Baukasten, hilft <a href="https://www.dsgvo-checken.de/blog/wix-und-google-fonts-so-prufen-sie-ihre-seite-und-finden-dsgvo-sichere">der Beitrag zu Wix und Google Fonts</a>. Wiederholen Sie nach jeder Änderung beide Prüfungen, Quelltext und Netzwerk-Tab, damit sicher ist, dass keine Anfrage mehr an Google geht.</p>
+<p>Wer die Schritte nicht von Hand durchgehen möchte, kann auch einen automatisierten Test nutzen; eine Einordnung dazu finden Sie unter <a href="https://www.dsgvo-checken.de/blog/google-fonts-dsgvo-check-rechtssichere-schriften-einbindung-uberprufen">Google Fonts DSGVO Check</a>. Eine rechtliche Beratung im Einzelfall ersetzt das nicht.</p>
+
+<h2>Fazit</h2>
+<p>Mit Strg+U, einer Suche nach fonts.googleapis.com und fonts.gstatic.com sowie einem Blick in den Netzwerk-Tab lässt sich in wenigen Schritten klären, ob und wodurch Google Fonts auf Ihrer Seite geladen werden. Entscheidend ist die Zuordnung des Treffers zu link-Tag, @import, CSS-Datei oder Theme- und Plugin-Einbindung, denn nur so setzen Sie an der richtigen Stelle an und können anschließend belegen, dass die Änderung gewirkt hat.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.dsgvo-checken.de/blog">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.dsgvo-checken.de/datenschutz">Datenschutz</a></footer>
+</body>
+</html>
