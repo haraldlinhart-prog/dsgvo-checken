@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird</title>
+<meta name="description" content="Jimdo Google Fonts deaktivieren: So finden Sie im Jimdo Creator und Dolphin die Schriftarten, ersetzen kritische Schriften und prüfen per Entwicklertools das Ergebnis.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dsgvo-checken.de/blog/jimdo-google-fonts-deaktivieren-und-im-browser-nachweisen-dass-nichts-">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird">
+<meta property="og:description" content="Jimdo Google Fonts deaktivieren: So finden Sie im Jimdo Creator und Dolphin die Schriftarten, ersetzen kritische Schriften und prüfen per Entwicklertools das Ergebnis.">
+<meta property="og:url" content="https://www.dsgvo-checken.de/blog/jimdo-google-fonts-deaktivieren-und-im-browser-nachweisen-dass-nichts-">
+<meta property="og:site_name" content="dsgvo-checken.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b0e63dfa8ead4.19912260.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b0e63dfa8ead4.19912260.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird","description":"Jimdo Google Fonts deaktivieren: So finden Sie im Jimdo Creator und Dolphin die Schriftarten, ersetzen kritische Schriften und prüfen per Entwicklertools das Ergebnis.","inLanguage":"de","datePublished":"2026-12-01T06:06:27.526Z","dateModified":"2026-12-01T06:06:27.526Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dsgvo-checken.de/blog/jimdo-google-fonts-deaktivieren-und-im-browser-nachweisen-dass-nichts-"},"url":"https://www.dsgvo-checken.de/blog/jimdo-google-fonts-deaktivieren-und-im-browser-nachweisen-dass-nichts-","image":"https://video.pan21.com/blog-images/img_6b0e63dfa8ead4.19912260.jpg","author":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"},"publisher":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird","itemListElement":[{"@type":"ListItem","position":1,"name":"dsgvo-checken.de","item":"https://www.dsgvo-checken.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.dsgvo-checken.de/blog"},{"@type":"ListItem","position":3,"name":"Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird","item":"https://www.dsgvo-checken.de/blog/jimdo-google-fonts-deaktivieren-und-im-browser-nachweisen-dass-nichts-"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.dsgvo-checken.de/">&larr; Zurück zu dsgvo-checken.de</a>
+<h1>Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird</h1>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b0e63dfa8ead4.19912260.jpg" alt="Jimdo: Google Fonts deaktivieren und im Browser nachweisen, dass nichts mehr geladen wird" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Wer eine Website mit Jimdo betreibt, hat keinen Zugriff auf den Quelltext des Themes wie bei WordPress. Trotzdem stellt sich die Frage, wie sich Google Fonts abschalten lassen. Dieser Artikel zeigt, wo im Jimdo-Editor die Schriftarten stecken, welche Schritte Sie selbst gehen können und wie Sie anschließend mit den Entwicklertools Ihres Browsers prüfen, ob noch Anfragen an <code>fonts.googleapis.com</code> laufen. Die rechtliche Einordnung lassen wir hier bewusst weg, dazu gibt es einen eigenen Beitrag zum <a href="https://www.dsgvo-checken.de/blog/google-fonts-dsgvo-check-rechtssichere-schriften-einbindung-uberprufen">Google Fonts DSGVO Check</a>.</p>
+
+<h2>Erst klären: Creator oder Dolphin?</h2>
+<p>Jimdo gibt es in zwei Varianten, und die Oberfläche unterscheidet sich deutlich:</p>
+<ul>
+<li><strong>Jimdo Creator</strong> ist der ältere, flexiblere Editor mit festen Designvorlagen. Schriften werden über die Design-Einstellungen gewählt.</li>
+<li><strong>Jimdo Dolphin</strong> ist die neuere, assistentengestützte Variante. Sie bietet weniger Einstellmöglichkeiten, die Schriftauswahl ist dort stärker vorgegeben.</li>
+</ul>
+<p>Sie erkennen Ihre Version meist an der Bedienoberfläche nach dem Login. Die Menübezeichnungen können sich mit Updates ändern, orientieren Sie sich daher an den Begriffen „Design“, „Schriften“ und „Schriftart“ statt an festen Klickpfaden.</p>
+
+<h2>Im Jimdo Creator Schriftarten finden</h2>
+<h3>Schritt 1: Design- und Schrifteinstellungen öffnen</h3>
+<p>Melden Sie sich an, öffnen Sie die Verwaltung der Website und wechseln Sie in den Bereich für das Design. Dort finden Sie in der Regel einen Punkt für Schriftarten oder Schrift-Einstellungen. Hier legen Sie fest, welche Schrift für Überschriften und welche für Fließtext gilt.</p>
+<h3>Schritt 2: Schriften der Auswahl beurteilen</h3>
+<p>Die Auswahlliste enthält eine Mischung aus Systemschriften und Webfonts. Webfonts können von externen Servern geladen werden. Ob eine bestimmte Schrift tatsächlich bei Google geladen wird, lässt sich der Liste nicht zuverlässig ansehen. Die Entwicklertools (siehe unten) geben die verbindliche Antwort. Stellen Sie deshalb zunächst fest, welche Schriften aktuell eingestellt sind, und notieren Sie sich diese.</p>
+<h3>Schritt 3: Schriften ersetzen</h3>
+<p>Testweise wählen Sie für Überschriften und Text Schriften, die als Systemschriften gelten, etwa Arial, Georgia oder Verdana, sofern sie in der Liste auftauchen. Diese liegen auf den Geräten der Besucher und müssen nicht nachgeladen werden. Speichern Sie, laden Sie die Seite neu und prüfen Sie das Ergebnis. Bleibt eine Anfrage an Google bestehen, kommt sie aus einer anderen Stelle, siehe den Abschnitt zu weiteren Quellen.</p>
+
+<h2>Im Jimdo Dolphin Schriften anpassen</h2>
+<p>Im Dolphin finden Sie die Schriftauswahl im Bereich für Design bzw. Stil der Website, häufig als Schriftpaar oder Schriftstil. Statt einzelner Schriften wählen Sie dort vorgefertigte Kombinationen. Probieren Sie verschiedene Kombinationen durch und prüfen Sie jeweils im Browser, ob externe Anfragen entstehen. Gibt es keine Kombination ohne Google-Anfrage, bleibt Ihnen, Jimdo über den Support nach einer datenschutzfreundlichen Lösung zu fragen oder einen Wechsel des Anbieters zu erwägen. Ein eigenes Hochladen von Schriftdateien oder ein Eingriff in den Code ist nicht in jedem Tarif oder Editor vorgesehen; prüfen Sie das in Ihrem Konto.</p>
+
+<h2>Weitere Quellen, die Google Fonts nachladen können</h2>
+<p>Auch wenn die Designschrift stimmt, kann eine Anfrage an Google aus anderen Elementen stammen:</p>
+<ul>
+<li>eingebettete Inhalte wie Google Maps oder YouTube-Videos</li>
+<li>HTML-/Widget-Elemente, in die Sie selbst Code eingefügt haben, zum Beispiel ein <code>&lt;link&gt;</code> auf Google Fonts</li>
+<li>Drittanbieter-Widgets, etwa Buchungs- oder Bewertungstools</li>
+</ul>
+<p>Öffnen Sie die Seiten, auf denen solche Elemente liegen, und entfernen Sie Code-Zeilen mit <code>fonts.googleapis.com</code> oder <code>fonts.gstatic.com</code>. Wie Sie solche Stellen im Code aufspüren, beschreibt der Beitrag <a href="https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e">Google Fonts im Quelltext finden</a>.</p>
+
+<h2>Kontrolle mit den Browser-Entwicklertools</h2>
+<h3>Schritt 1: Netzwerk-Ansicht öffnen</h3>
+<p>Öffnen Sie Ihre veröffentlichte Seite (nicht nur die Vorschau im Editor) in Chrome, Edge oder Firefox. Drücken Sie F12 oder rufen Sie per Rechtsklick „Untersuchen“ auf. Wechseln Sie zum Reiter „Netzwerk“ (englisch „Network“).</p>
+<h3>Schritt 2: Cache umgehen und neu laden</h3>
+<p>Aktivieren Sie die Option zum Deaktivieren des Caches, solange die Entwicklertools offen sind, und laden Sie die Seite mit Strg+Umschalt+R (Mac: Cmd+Umschalt+R) neu. Nur so sehen Sie alle Anfragen und nicht bloß zwischengespeicherte.</p>
+<h3>Schritt 3: Nach Google filtern</h3>
+<p>Tippen Sie ins Filterfeld <code>fonts.g</code>. Damit erscheinen sowohl <code>fonts.googleapis.com</code> (Stylesheet) als auch <code>fonts.gstatic.com</code> (Schriftdateien). Bleibt die Liste leer, wird auf dieser Seite nichts von dort geladen. Zusätzlich lohnt der Filter „Font“, der alle geladenen Schriftdateien zeigt, und die Spalte „Domain“, die verrät, woher sie stammen.</p>
+<h3>Schritt 4: Mehrere Seiten und Geräte testen</h3>
+<p>Prüfen Sie nicht nur die Startseite, sondern Unterseiten mit Karten, Videos, Formularen oder Blog-Beiträgen. Testen Sie außerdem in einem privaten Fenster, damit Erweiterungen und gespeicherte Daten das Bild nicht verfälschen. Wiederholen Sie den Test nach jeder Änderung an Design oder Inhalten.</p>
+
+<h2>Wenn der Filter doch Treffer zeigt</h2>
+<ul>
+<li>Klicken Sie auf den Eintrag und sehen Sie unter „Initiator“ nach, welche Datei die Anfrage auslöst.</li>
+<li>Stammt sie aus einem eingebetteten Element, entfernen oder ersetzen Sie dieses.</li>
+<li>Stammt sie aus dem Design selbst, wechseln Sie zu einer anderen Schrift oder fragen den Jimdo-Support.</li>
+<li>Haben Sie Änderungen gespeichert, aber nichts verändert sich, veröffentlichen Sie die Seite erneut und leeren den Cache.</li>
+</ul>
+<p>Wer neben Jimdo auch andere Systeme betreut, findet ein vergleichbares Vorgehen für WordPress im Beitrag <a href="https://www.dsgvo-checken.de/blog/divi-und-google-fonts-so-schalten-sie-externe-schriften-im-theme-ab-un">Divi und Google Fonts</a>.</p>
+
+<h2>Was Sie dokumentieren sollten</h2>
+<p>Halten Sie fest, wann Sie welche Schrift geändert und geprüft haben, am besten mit einem Screenshot der leeren Netzwerk-Liste samt Datum. Das ersetzt keine Rechtsberatung, hilft aber, den eigenen Stand nachzuvollziehen.</p>
+
+<h2>Fazit</h2>
+<p>Bei Jimdo lassen sich Google Fonts nicht über einen einzelnen Schalter abstellen. Meist führt der Weg über die Schriftauswahl im Design, den Austausch gegen Systemschriften und das Entfernen manueller Einbettungen. Entscheidend ist die Kontrolle: Erst die Netzwerk-Ansicht der Entwicklertools zeigt, ob wirklich keine Anfragen mehr an Google gehen. Ein Ergebnis lässt sich je nach Tarif und Editor nicht in jedem Fall erreichen, prüfen Sie daher Ihre Seite konkret.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.dsgvo-checken.de/blog">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.dsgvo-checken.de/datenschutz">Datenschutz</a></footer>
+</body>
+</html>
