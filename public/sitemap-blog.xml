@@ -2,8 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.dsgvo-checken.de/blog</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.dsgvo-checken.de/blog/borlabs-cookie-alternative-wechselratgeber-mit-migrations-checkliste-f</loc>

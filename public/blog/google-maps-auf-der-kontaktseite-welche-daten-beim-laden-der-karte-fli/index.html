@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreundlich einbinden</title>
+<meta name="description" content="Google Maps einbinden und Datenschutz beachten: Was beim Laden der Karte passiert, wann eine Einwilligung nötig ist und welche Alternativen es für Ihre Kontaktseite gibt.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreundlich einbinden">
+<meta property="og:description" content="Google Maps einbinden und Datenschutz beachten: Was beim Laden der Karte passiert, wann eine Einwilligung nötig ist und welche Alternativen es für Ihre Kontaktseite gibt.">
+<meta property="og:url" content="https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli">
+<meta property="og:site_name" content="dsgvo-checken.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b1106f1c33ff1.96093790.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b1106f1c33ff1.96093790.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreund…","description":"Google Maps einbinden und Datenschutz beachten: Was beim Laden der Karte passiert, wann eine Einwilligung nötig ist und welche Alternativen es für Ihre Kontaktseite gibt.","inLanguage":"de","datePublished":"2026-12-03T06:06:43.597Z","dateModified":"2026-12-03T06:06:43.597Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli"},"url":"https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli","image":"https://video.pan21.com/blog-images/img_6b1106f1c33ff1.96093790.jpg","author":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"},"publisher":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreund…","itemListElement":[{"@type":"ListItem","position":1,"name":"dsgvo-checken.de","item":"https://www.dsgvo-checken.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.dsgvo-checken.de/blog"},{"@type":"ListItem","position":3,"name":"Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreund…","item":"https://www.dsgvo-checken.de/blog/google-maps-auf-der-kontaktseite-welche-daten-beim-laden-der-karte-fli"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.dsgvo-checken.de/">&larr; Zurück zu dsgvo-checken.de</a>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b1106f1c33ff1.96093790.jpg" alt="Google Maps auf der Kontaktseite: Welche Daten beim Laden der Karte fließen und wie Sie sie datenschutzfreundlich einbinden" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Auf fast jeder Kontaktseite findet sich eine Anfahrtskarte. Meist ist es ein eingebetteter Kartenausschnitt von Google, der mit wenigen Zeilen Code eingefügt wurde. Wer Google Maps einbinden will und dabei den Datenschutz ernst nimmt, sollte verstehen, was im Hintergrund passiert. Dieser Beitrag erklärt das und zeigt, welche Wege es gibt.</p>
+
+<h2>Was passiert beim Laden einer eingebetteten Karte?</h2>
+<p>Binden Sie eine Karte per iframe oder über die Maps-Programmierschnittstelle ein, lädt der Browser des Besuchers Inhalte direkt von Servern des Anbieters. Dabei wird zwangsläufig die IP-Adresse übertragen, dazu technische Angaben wie Browsertyp, Sprache und die aufgerufene Seite. Je nach Einbindung können außerdem Skripte und Schriften nachgeladen werden, und es können Cookies oder ähnliche Speichermechanismen zum Einsatz kommen.</p>
+<p>Entscheidend: Das passiert schon beim Seitenaufruf, also bevor der Besucher überhaupt mit der Karte interagiert hat. Er hat also keine Möglichkeit, es zu verhindern, wenn die Karte einfach fest im Code steht.</p>
+
+<h2>Warum ist das rechtlich relevant?</h2>
+<p>Die IP-Adresse gilt als personenbezogenes Datum. Die Übermittlung an einen Drittanbieter braucht deshalb eine Rechtsgrundlage nach der DSGVO. Kommen Cookies oder vergleichbare Zugriffe auf das Endgerät hinzu, greift zusätzlich das Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG), das in der Regel eine Einwilligung verlangt, sofern der Zugriff nicht unbedingt erforderlich ist. Ob eine Karte „unbedingt erforderlich“ ist, wird meist verneint, denn die Seite funktioniert auch ohne sie, und die Adresse lässt sich als Text angeben.</p>
+<p>Verlassen Sie sich nicht darauf, dass eine Berufung auf berechtigtes Interesse automatisch trägt. Wer die Karte ohne Einwilligung lädt, sollte das sehr sorgfältig prüfen. Im Zweifel ist die Einwilligung der sicherere Weg. Eine verbindliche Einzelfallbewertung kann Ihnen nur eine Rechtsberatung geben.</p>
+
+<h2>Möglichkeiten für eine datenschutzfreundlichere Einbindung</h2>
+<h3>1. Karte erst nach Einwilligung laden</h3>
+<p>Üblich ist ein Platzhalter, der anstelle der Karte erscheint. Erst nach einem Klick, mit Hinweis auf die Datenübertragung, wird die Karte geladen. Wichtig ist, dass wirklich nichts vom Drittanbieter geladen wird, bevor der Besucher zugestimmt hat. Ein Consent-Banner, das Dienste nur optisch auflistet, aber im Hintergrund trotzdem lädt, hilft nicht.</p>
+<h3>2. Zwei-Klick-Lösung mit eigenem Platzhalter</h3>
+<p>Der Platzhalter kann ein statisches Bild Ihres Standorts sein, das von Ihrem eigenen Server kommt. Daneben stehen ein kurzer Hinweis und eine Schaltfläche „Karte laden“. Das ist verständlich für Besucher und einfach umzusetzen.</p>
+<h3>3. Alternative Kartenlösungen</h3>
+<p>Statt Google können Sie andere Kartendienste nutzen, etwa auf OpenStreetMap-Daten basierende. Auch hier gilt: Sobald Kacheln von einem fremden Server geladen werden, wird die IP-Adresse übertragen. Der Vorteil liegt eher in einem anderen Anbieter und möglicherweise besseren Vertragsbedingungen, nicht darin, dass die Frage entfällt. Prüfen Sie daher die Angaben des jeweiligen Anbieters.</p>
+<h3>4. Statisches Bild plus Link</h3>
+<p>Die einfachste Variante: Sie zeigen einen Screenshot oder eine selbst erstellte Grafik der Anfahrt und verlinken auf den Kartendienst. Daten werden erst übertragen, wenn der Besucher den Link bewusst anklickt. Beachten Sie die Nutzungsbedingungen des Kartenanbieters, wenn Sie Kartenausschnitte als Bild verwenden.</p>
+<h3>5. Adresse und Anfahrtsbeschreibung als Text</h3>
+<p>Straße, Ort, Haltestellen und Parkmöglichkeiten als Text kosten keine Daten und helfen Besuchern oft mehr als eine kleine Karte.</p>
+
+<h2>Datenschutzerklärung und Einwilligungstext anpassen</h2>
+<p>Setzen Sie Google Maps ein, muss die Datenschutzerklärung den Dienst nennen. Sie sollte erklären, welche Daten übertragen werden, zu welchem Zweck, auf welcher Rechtsgrundlage, und wie die Einwilligung widerrufen werden kann. Auch eine mögliche Übermittlung in Drittländer gehört in verständlicher Form dazu. Die Angaben müssen zur tatsächlichen technischen Umsetzung passen; ein pauschaler Mustertext reicht nicht, wenn die Seite etwas anderes tut.</p>
+
+<h2>So prüfen Sie Ihre Seite selbst</h2>
+<ul>
+<li>Öffnen Sie die Kontaktseite in einem frischen Browserfenster, ohne vorher Cookies zu akzeptieren.</li>
+<li>Öffnen Sie die Entwicklerwerkzeuge und den Reiter „Netzwerk“. Laden Sie die Seite neu und filtern Sie nach Domains von Google, etwa google.com oder gstatic.com.</li>
+<li>Gibt es Anfragen, bevor Sie eingewilligt haben, wird die Karte unzulässig früh geladen.</li>
+<li>Durchsuchen Sie den Quelltext nach „maps“ oder iframe-Einträgen. Wie das gezielt geht, zeigt unser Beitrag <a href="https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e">Google Fonts im Quelltext finden</a>, das Vorgehen ist übertragbar.</li>
+<li>Prüfen Sie auch, ob die Karte über ein Plugin, ein Theme-Element oder einen Tag-Manager-Container nachgeladen wird. Was der Container verraten kann, beschreibt der Artikel <a href="https://www.dsgvo-checken.de/blog/google-tag-manager-datenschutzkonform-nutzen-was-der-container-verrat-">Google Tag Manager datenschutzkonform nutzen</a>.</li>
+</ul>
+<p>Oft sind Karten nicht der einzige Drittanbieter-Zugriff. Auch Schriften werden gern extern geladen; wie Sie das einordnen, lesen Sie im <a href="https://www.dsgvo-checken.de/blog/google-fonts-dsgvo-check-rechtssichere-schriften-einbindung-uberprufen">Google Fonts DSGVO Check</a>.</p>
+
+<h2>Häufige Fehler</h2>
+<ul>
+<li>Die Karte wird über das Theme oder ein Plugin geladen, das niemand mehr im Blick hat.</li>
+<li>Der Einwilligungs-Dialog existiert, blockiert die Karte aber nicht.</li>
+<li>Die Datenschutzerklärung nennt Google Maps nicht oder beschreibt andere Dienste.</li>
+<li>Nach einem Relaunch taucht die alte Einbindung in einer Unterseite wieder auf.</li>
+</ul>
+
+<h2>Fazit</h2>
+<p>Eine Karte auf der Kontaktseite ist praktisch, aber kein Selbstläufer. Prüfen Sie, welche Anfragen Ihre Seite wirklich auslöst, laden Sie Inhalte von Dritten erst nach Einwilligung oder verzichten Sie auf die eingebettete Karte zugunsten von Text und Link. Dokumentieren Sie die Lösung in der Datenschutzerklärung und kontrollieren Sie sie regelmäßig, denn Änderungen an Theme oder Plugins können alte Einbindungen zurückbringen.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.dsgvo-checken.de/blog">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.dsgvo-checken.de/datenschutz">Datenschutz</a></footer>
+</body>
+</html>
