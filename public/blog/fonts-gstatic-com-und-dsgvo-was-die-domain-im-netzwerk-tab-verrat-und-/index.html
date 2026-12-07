@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden</title>
+<meta name="description" content="fonts.gstatic.com im Quelltext oder Netzwerk-Tab gefunden? So erkennen Sie die Anfragen, finden die Quelle und prüfen nach der Umstellung, ob wirklich nichts mehr geladen wird.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dsgvo-checken.de/blog/fonts-gstatic-com-und-dsgvo-was-die-domain-im-netzwerk-tab-verrat-und-">
+<meta property="og:type" content="article">
+<meta property="og:title" content="fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden">
+<meta property="og:description" content="fonts.gstatic.com im Quelltext oder Netzwerk-Tab gefunden? So erkennen Sie die Anfragen, finden die Quelle und prüfen nach der Umstellung, ob wirklich nichts mehr geladen wird.">
+<meta property="og:url" content="https://www.dsgvo-checken.de/blog/fonts-gstatic-com-und-dsgvo-was-die-domain-im-netzwerk-tab-verrat-und-">
+<meta property="og:site_name" content="dsgvo-checken.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b164cbbaf69b9.75735452.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b164cbbaf69b9.75735452.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden","description":"fonts.gstatic.com im Quelltext oder Netzwerk-Tab gefunden? So erkennen Sie die Anfragen, finden die Quelle und prüfen nach der Umstellung, ob wirklich nichts mehr geladen wird.","inLanguage":"de","datePublished":"2026-12-07T06:05:51.779Z","dateModified":"2026-12-07T06:05:51.779Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dsgvo-checken.de/blog/fonts-gstatic-com-und-dsgvo-was-die-domain-im-netzwerk-tab-verrat-und-"},"url":"https://www.dsgvo-checken.de/blog/fonts-gstatic-com-und-dsgvo-was-die-domain-im-netzwerk-tab-verrat-und-","image":"https://video.pan21.com/blog-images/img_6b164cbbaf69b9.75735452.jpg","author":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"},"publisher":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden","itemListElement":[{"@type":"ListItem","position":1,"name":"dsgvo-checken.de","item":"https://www.dsgvo-checken.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.dsgvo-checken.de/blog"},{"@type":"ListItem","position":3,"name":"fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden","item":"https://www.dsgvo-checken.de/blog/fonts-gstatic-com-und-dsgvo-was-die-domain-im-netzwerk-tab-verrat-und-"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.dsgvo-checken.de/">&larr; Zurück zu dsgvo-checken.de</a>
+<h1>fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden</h1>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b164cbbaf69b9.75735452.jpg" alt="fonts.gstatic.com und DSGVO: Was die Domain im Netzwerk-Tab verrät und wie Sie sie loswerden" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Wer seine Website auf Google Fonts prüft, stößt früher oder später auf eine Domain, die auf den ersten Blick unscheinbar wirkt: <strong>fonts.gstatic.com</strong>. Sie taucht in Prüfberichten, in Browser-Werkzeugen und in Suchanfragen im Quelltext auf. Dieser Artikel erklärt, wofür die Domain da ist, warum sie im Zusammenhang mit der DSGVO relevant ist und wie Sie plattformunabhängig herausfinden, woher die Anfragen kommen und ob sie nach einer Umstellung wirklich verschwunden sind.</p>
+
+<h2>Was ist fonts.gstatic.com?</h2>
+<p>Bei Google Fonts arbeiten zwei Domains zusammen:</p>
+<ul>
+<li><strong>fonts.googleapis.com</strong> liefert das CSS. Diese Stylesheet-Datei enthält die <code>@font-face</code>-Regeln und verweist auf die eigentlichen Schriftdateien.</li>
+<li><strong>fonts.gstatic.com</strong> liefert die Schriftdateien selbst, meist im Format WOFF2.</li>
+</ul>
+<p>Der Ablauf ist also zweistufig: Der Browser lädt zuerst das CSS von googleapis.com, liest dort die Adresse der Schriftdatei und holt diese dann von gstatic.com. Das hat eine praktische Folge für die Suche: Im Quelltext Ihrer Seite steht häufig nur googleapis.com, während gstatic.com erst im geladenen CSS oder im Netzwerkverkehr sichtbar wird. Wer nur den HTML-Quelltext durchsucht, übersieht die Domain deshalb leicht.</p>
+
+<h2>Ist die Domain DSGVO-relevant?</h2>
+<p>Ja, im selben Sinn wie googleapis.com. Sobald ein Besucherbrowser die Schriftdatei bei Google abruft, wird eine Verbindung zu einem Server eines Drittanbieters aufgebaut. Dabei werden technisch zwangsläufig Daten wie die IP-Adresse übertragen. Ob das im Einzelfall zulässig ist, hängt von der Rechtsgrundlage ab. Die rechtliche Einordnung ist ein eigenes Thema, das wir hier nicht wiederholen. Für die technische Prüfung gilt: Eine Anfrage an gstatic.com ist ein klares Indiz, dass Schriften von Google-Servern geladen werden. Allerdings ist gstatic.com eine allgemeine Domain für statische Inhalte von Google. Nicht jede Anfrage dorthin muss eine Schrift sein, deshalb lohnt der Blick auf den Dateityp und die genaue Adresse.</p>
+
+<h2>Anfragen im Browser erkennen: DevTools Schritt für Schritt</h2>
+<p>Die zuverlässigste Methode ist der Netzwerk-Tab der Entwicklerwerkzeuge. Sie funktioniert in gängigen Browsern ähnlich.</p>
+<h3>Vorbereitung</h3>
+<ul>
+<li>Öffnen Sie die Seite in einem privaten Fenster, damit keine Erweiterungen oder zwischengespeicherte Inhalte das Ergebnis verfälschen.</li>
+<li>Öffnen Sie die DevTools (meist mit F12) und wechseln Sie zum Reiter „Netzwerk“ bzw. „Network“.</li>
+<li>Aktivieren Sie die Option, den Cache zu deaktivieren, und laden Sie die Seite neu.</li>
+</ul>
+<h3>Filtern und lesen</h3>
+<ul>
+<li>Tragen Sie in das Filterfeld <code>gstatic</code> ein. Wählen Sie alternativ den Typ „Font“.</li>
+<li>Prüfen Sie in der Spalte „Domain“ oder in den Details die vollständige URL. Schriftdateien enden typischerweise auf <code>.woff2</code>.</li>
+<li>Filtern Sie zusätzlich nach <code>googleapis</code>, um das zugehörige CSS zu finden.</li>
+</ul>
+<p>Wichtig: Testen Sie nicht nur die Startseite. Rufen Sie auch Unterseiten, Kontaktformulare, Blogbeiträge und Seiten mit eingebetteten Inhalten auf. Manche Quellen laden Schriften nur dort.</p>
+
+<h2>Woher kommen die Anfragen?</h2>
+<p>Im Netzwerk-Tab zeigt die Spalte „Initiator“, welche Datei die Anfrage ausgelöst hat. Ein Klick auf den Eintrag zeigt die Aufrufkette. So ordnen Sie den Treffer einer der typischen Quellen zu.</p>
+<h3>Theme</h3>
+<p>Viele Themes binden Schriften über eine eigene Funktion oder Einstellung ein. Der Initiator ist dann ein CSS- oder JavaScript-Pfad im Theme-Ordner, etwa unter <code>/wp-content/themes/</code> oder dem entsprechenden Verzeichnis Ihres Systems.</p>
+<h3>Plugin oder Modul</h3>
+<p>Seitenbaukästen, Slider, Formular- oder Kartenerweiterungen laden oft eigene Schriften nach. Der Pfad verweist dann auf einen Plugin- oder Modulordner. Prüfen Sie dort die Einstellungen, oft gibt es eine Option für lokale Schriften.</p>
+<h3>Embed</h3>
+<p>Eingebettete Inhalte wie Videos, Karten, Terminbuchungen oder Bewertungs-Widgets laufen häufig in einem iFrame. Deren Anfragen erscheinen im Netzwerk-Tab, gehören aber zum fremden Inhalt. Hier lässt sich oft nur ändern, ob Sie den Embed überhaupt nutzen oder erst nach Einwilligung laden.</p>
+<h3>Drittanbieter-Skript</h3>
+<p>Chat-Widgets, Cookie-Banner, Tracking- oder Marketing-Skripte können Schriften dynamisch nachladen. Der Initiator ist dann ein externes Skript. Ein Hinweis darauf ist, dass im HTML-Quelltext gar nichts zu finden ist, die Anfrage aber trotzdem im Netzwerk-Tab auftaucht.</p>
+<p>Wie Sie verwandte Treffer im Quelltext finden und einordnen, beschreibt auch unser Beitrag zum <a href="https://www.dsgvo-checken.de/blog/google-fonts-dsgvo-check-rechtssichere-schriften-einbindung-uberprufen">Google Fonts DSGVO Check</a>. Für Wix-Seiten gibt es einen eigenen Ablauf im Artikel <a href="https://www.dsgvo-checken.de/blog/wix-und-google-fonts-so-prufen-sie-ihre-seite-und-finden-dsgvo-sichere">Wix und Google Fonts</a>.</p>
+
+<h2>Anfragen entfernen: zwei Wege</h2>
+<h3>Lokales Hosting</h3>
+<p>Die saubere Lösung ist, die Schriftdateien auf dem eigenen Server auszuliefern. Sie laden die benötigten Schnitte herunter, legen sie auf Ihrem Webspace ab und verweisen im CSS per <code>@font-face</code> auf diese Dateien. Gleichzeitig müssen Sie den bisherigen Verweis auf googleapis.com entfernen, sonst bleibt die Google-Anfrage bestehen. Bei Themes und Plugins ist es oft sinnvoller, die vorhandene Option zum lokalen Laden zu nutzen, statt Code zu ändern. Prüfen Sie dabei auch die Lizenzbedingungen der jeweiligen Schrift.</p>
+<h3>Blockieren der Domain</h3>
+<p>Wenn Sie eine Quelle nicht ändern können, etwa bei einem Drittanbieter-Skript, kann das Blockieren helfen. Das kann über die Einwilligungslösung geschehen, sodass der betroffene Dienst erst nach Zustimmung lädt. Auch ein serverseitiger Eingriff, zum Beispiel über eine Content-Security-Policy, kann Anfragen an die Domain unterbinden. Bedenken Sie: Wird die Schrift blockiert, greift der Browser auf eine Ersatzschrift zurück, und das Design kann sich verändern. Ein Blockieren ersetzt also keine Schrift, es verhindert nur den Abruf.</p>
+
+<h2>Nach der Umstellung prüfen</h2>
+<p>Viele Umstellungen scheitern an Kleinigkeiten. Gehen Sie deshalb so vor:</p>
+<ul>
+<li>Leeren Sie alle Caches: Browser, Website-Cache, Plugin-Cache und gegebenenfalls ein CDN.</li>
+<li>Öffnen Sie ein privates Fenster, aktivieren Sie im Netzwerk-Tab „Cache deaktivieren“ und laden Sie die Seite neu.</li>
+<li>Filtern Sie nach <code>gstatic</code> und <code>googleapis</code>. Beide Listen sollten leer bleiben.</li>
+<li>Prüfen Sie mehrere Seitentypen, auch solche mit Embeds, Formularen und Pop-ups.</li>
+<li>Testen Sie mit und ohne Zustimmung im Cookie-Banner, da manche Dienste erst danach laden.</li>
+<li>Kontrollieren Sie auch die mobile Ansicht, denn manche Themes liefern abweichende Stylesheets aus.</li>
+<li>Wiederholen Sie den Test nach Updates von Theme oder Plugins, weil diese alte Einstellungen zurücksetzen können.</li>
+</ul>
+<p>Sehen Sie nun Schriftdateien, die von Ihrer eigenen Domain kommen, hat die Umstellung funktioniert. Eine ergänzende Übersicht über weitere Prüfpunkte bietet der <a href="https://www.dsgvo-checken.de/blog/ist-meine-website-dsgvo-konform-selbstcheck-in-7-schritten">Selbstcheck in 7 Schritten</a>.</p>
+
+<h2>Fazit</h2>
+<p>fonts.gstatic.com ist die Domain, von der Google die eigentlichen Schriftdateien ausliefert, während googleapis.com das CSS bereitstellt. Anfragen dorthin sind ein verlässliches Zeichen für eingebundene Google Fonts und damit für eine Verbindung zu Google-Servern. Mit dem Netzwerk-Tab finden Sie die Anfragen, über den Initiator die Quelle, und mit lokalem Hosting oder gezieltem Blockieren beseitigen Sie sie. Erst ein erneuter Test mit leerem Cache zeigt, ob die Umstellung vollständig ist. Für die rechtliche Bewertung Ihres Einzelfalls sollten Sie bei Unsicherheit fachkundigen Rat einholen.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.dsgvo-checken.de/blog">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.dsgvo-checken.de/datenschutz">Datenschutz</a></footer>
+</body>
+</html>
