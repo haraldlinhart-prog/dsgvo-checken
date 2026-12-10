@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten</title>
+<meta name="description" content="Google Fonts Abmahnung vermeiden: Checkliste zum Erkennen externer Schriften, lokalen Einbinden, Nachprüfen auf Reste und Dokumentieren der Umstellung.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dsgvo-checken.de/blog/google-fonts-abmahnung-vermeiden-die-pruf-checkliste-fur-ihre-eigene-w">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten">
+<meta property="og:description" content="Google Fonts Abmahnung vermeiden: Checkliste zum Erkennen externer Schriften, lokalen Einbinden, Nachprüfen auf Reste und Dokumentieren der Umstellung.">
+<meta property="og:url" content="https://www.dsgvo-checken.de/blog/google-fonts-abmahnung-vermeiden-die-pruf-checkliste-fur-ihre-eigene-w">
+<meta property="og:site_name" content="dsgvo-checken.de">
+<meta property="og:image" content="https://video.pan21.com/blog-images/img_6b1a411bf12f05.75749540.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://video.pan21.com/blog-images/img_6b1a411bf12f05.75749540.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten","description":"Google Fonts Abmahnung vermeiden: Checkliste zum Erkennen externer Schriften, lokalen Einbinden, Nachprüfen auf Reste und Dokumentieren der Umstellung.","inLanguage":"de","datePublished":"2026-12-10T06:05:19.283Z","dateModified":"2026-12-10T06:05:19.283Z","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.dsgvo-checken.de/blog/google-fonts-abmahnung-vermeiden-die-pruf-checkliste-fur-ihre-eigene-w"},"url":"https://www.dsgvo-checken.de/blog/google-fonts-abmahnung-vermeiden-die-pruf-checkliste-fur-ihre-eigene-w","image":"https://video.pan21.com/blog-images/img_6b1a411bf12f05.75749540.jpg","author":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"},"publisher":{"@type":"Organization","name":"dsgvo-checken.de","url":"https://www.dsgvo-checken.de/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","name":"Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten","itemListElement":[{"@type":"ListItem","position":1,"name":"dsgvo-checken.de","item":"https://www.dsgvo-checken.de/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.dsgvo-checken.de/blog"},{"@type":"ListItem","position":3,"name":"Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten","item":"https://www.dsgvo-checken.de/blog/google-fonts-abmahnung-vermeiden-die-pruf-checkliste-fur-ihre-eigene-w"}]}</script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; color: #1a1a1a; }
+  h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.4rem; margin-top: 2rem; }
+  h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+  p { margin: 1rem 0; }
+  a.back { display: inline-block; margin-bottom: 24px; color: #666; text-decoration: none; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<a class="back" href="https://www.dsgvo-checken.de/">&larr; Zurück zu dsgvo-checken.de</a>
+<figure style="margin:0 0 1.5rem;"><img src="https://video.pan21.com/blog-images/img_6b1a411bf12f05.75749540.jpg" alt="Google Fonts Abmahnung vermeiden: Die Prüf-Checkliste für Ihre eigene Website in sechs Schritten" style="width:100%;height:auto;border-radius:8px;" loading="lazy"><figcaption style="font-size:0.78rem;color:#8a9a94;margin-top:0.4rem;">Bild: Pixabay</figcaption></figure>
+<p>Wer eine Website betreibt, hat die Berichte über Abmahnungen wegen Google Fonts vermutlich mitbekommen. Die Hintergründe dazu sind an anderer Stelle ausführlich beschrieben. Dieser Beitrag setzt früher an: Er zeigt, wie Sie Ihre Seite selbst prüfen und umstellen, bevor ein Schreiben im Postfach liegt. Das Ziel ist, das Risiko einer Google Fonts Abmahnung zu verringern. Eine Garantie, dass nie jemand etwas beanstandet, kann keine Checkliste geben.</p>
+
+<h2>Der Grundgedanke in einem Satz</h2>
+<p>Problematisch ist, wenn der Browser Ihrer Besucher Schriften direkt von Google-Servern lädt. Die Lösung ist, die Schriftdateien von Ihrem eigenen Server auszuliefern. Alles Weitere ist Handwerk: finden, umstellen, kontrollieren, festhalten.</p>
+
+<h2>Schritt 1: Google Fonts im Quelltext erkennen</h2>
+<p>Öffnen Sie Ihre Startseite im Browser und rufen Sie den Seitenquelltext auf (meist Rechtsklick und „Seitenquelltext anzeigen“ oder die Tastenkombination Strg+U). Suchen Sie mit Strg+F nach diesen Begriffen:</p>
+<ul>
+<li><strong>fonts.googleapis.com</strong> – typisch für ein Stylesheet, das die Schrift-Definitionen nachlädt</li>
+<li><strong>fonts.gstatic.com</strong> – die Domain, von der die eigentlichen Schriftdateien kommen</li>
+<li><strong>@import</strong> in eingebundenen CSS-Dateien, die auf diese Adressen verweisen</li>
+<li><strong>preconnect</strong>-Hinweise, die auf die genannten Domains zeigen</li>
+</ul>
+<p>Beachten Sie: Der Treffer im Quelltext allein sagt noch nicht, welches Theme oder Plugin ihn erzeugt. Wie Sie Fundstellen einordnen, erklärt der Beitrag <a href="https://www.dsgvo-checken.de/blog/google-fonts-im-quelltext-finden-treffer-aufspuren-und-der-richtigen-e">Google Fonts im Quelltext finden</a>.</p>
+
+<h2>Schritt 2: Im Netzwerk-Tab gegenprüfen</h2>
+<p>Der Quelltext zeigt nur, was im HTML steht. Manche Skripte laden Schriften erst nachträglich. Deshalb lohnt der zweite Blick:</p>
+<ol>
+<li>Öffnen Sie die Entwicklerwerkzeuge des Browsers (meist F12) und wechseln Sie in den Reiter „Netzwerk“.</li>
+<li>Aktivieren Sie, falls vorhanden, die Option, den Cache zu deaktivieren.</li>
+<li>Laden Sie die Seite neu und tragen Sie im Filterfeld „font“ oder die Domainnamen ein.</li>
+<li>Prüfen Sie die Spalte mit der Herkunft der Dateien: Erscheinen dort Google-Domains, wird noch extern geladen.</li>
+</ol>
+<p>Wiederholen Sie das nicht nur für die Startseite, sondern auch für Unterseiten, Kontaktformulare, Blogbeiträge und Seiten mit besonderen Vorlagen. Häufig steckt die Fremdschrift nur in einem einzelnen Seitentyp.</p>
+
+<h2>Schritt 3: Lokal einbinden</h2>
+<p>Die Schriften werden heruntergeladen, auf dem eigenen Webspace abgelegt und per CSS eingebunden. Eine ausführliche Anleitung bietet der Artikel <a href="https://www.dsgvo-checken.de/blog/google-fonts-selbst-hosten-schritt-fur-schritt-vom-google-server-zur-e">Google Fonts selbst hosten</a>. Hier die Kurzfassung nach Ausgangslage.</p>
+
+<h3>Eigenes CSS</h3>
+<p>Laden Sie die benötigten Schnitte (etwa Regular und Bold) im Format WOFF2 herunter, legen Sie sie in einen Ordner wie /fonts/ und definieren Sie sie mit @font-face. Entfernen Sie anschließend den Link oder @import zu Google aus dem HTML bzw. CSS. Wichtig: Der alte Verweis muss wirklich verschwinden, sonst laden Besucher weiterhin extern.</p>
+
+<h3>WordPress-Theme</h3>
+<p>Viele Themes bieten in den Einstellungen eine Option, Google Fonts lokal zu laden oder zu deaktivieren. Prüfen Sie die Typografie-Einstellungen und, falls vorhanden, den Customizer. Bei eigenen Child-Themes finden sich die Einbindungen oft in der functions.php, wo Schriften per Funktion eingereiht werden. Änderungen sollten Sie im Child-Theme vornehmen, damit ein Update sie nicht überschreibt.</p>
+
+<h3>Plugins und Page Builder</h3>
+<p>Page Builder, Slider, Formular- und Shop-Erweiterungen bringen oft eigene Schriftoptionen mit. Suchen Sie in deren Einstellungen nach Optionen wie „Google Fonts laden“ oder „lokal hosten“. Alternativ gibt es Plugins, die externe Schriftverweise erkennen und lokal bereitstellen. Verlassen Sie sich darauf nicht blind, sondern prüfen Sie das Ergebnis nach Schritt 4.</p>
+
+<h2>Schritt 4: Nachprüfung auf Reste</h2>
+<p>Die meisten Fehler passieren nicht bei der Umstellung, sondern danach: Irgendwo bleibt ein Rest. Gehen Sie diese Stellen durch:</p>
+<ul>
+<li><strong>Cache leeren:</strong> Seiten-Cache, Plugin-Cache, Server-Cache und gegebenenfalls CDN. Testen Sie danach in einem privaten Browserfenster.</li>
+<li><strong>Zusammengefasste CSS-Dateien:</strong> Optimierungs-Plugins fassen Dateien zusammen. Nach der Umstellung muss diese Zusammenfassung neu erzeugt werden.</li>
+<li><strong>Theme-Dateien:</strong> Durchsuchen Sie Theme- und Child-Theme-Ordner nach „googleapis“ und „gstatic“.</li>
+<li><strong>Inaktive und aktive Plugins:</strong> Auch einzelne Erweiterungen können Schriften nachladen, etwa bei bestimmten Widgets.</li>
+<li><strong>Eingebettete Inhalte:</strong> Externe Dienste wie Karten oder Videos haben eigene Schriften und Anfragen. Das ist ein getrenntes Thema, sollte aber bewusst geprüft werden.</li>
+<li><strong>Weitere Seiten und Vorlagen:</strong> Landingpages, Fehlerseiten, Newsletter-Anmeldung, Shop-Kasse.</li>
+</ul>
+<p>Wiederholen Sie danach Schritt 2 im Netzwerk-Tab. Erst wenn dort auf allen geprüften Seiten keine Google-Domain mehr für Schriften auftaucht, ist die Umstellung abgeschlossen. Eine Hilfe für die Gesamtbewertung bietet der <a href="https://www.dsgvo-checken.de/blog/google-fonts-dsgvo-check-rechtssichere-schriften-einbindung-uberprufen">Google Fonts DSGVO Check</a>.</p>
+
+<h2>Schritt 5: Die Umstellung dokumentieren</h2>
+<p>Falls Sie später nachweisen müssen, dass Sie sorgfältig gehandelt haben, hilft eine nachvollziehbare Dokumentation. Halten Sie fest:</p>
+<ul>
+<li>Datum der Prüfung vor der Umstellung und was gefunden wurde (Screenshot des Netzwerk-Tabs oder Quelltext-Treffer)</li>
+<li>Welche Maßnahmen Sie getroffen haben: geänderte Dateien, Einstellungen, Plugins</li>
+<li>Datum der Nachprüfung mit Screenshot, der keine externen Schriftabrufe mehr zeigt</li>
+<li>Welche Seiten und Browser Sie getestet haben</li>
+<li>Wer die Änderung vorgenommen hat, falls eine Agentur oder ein Dienstleister beteiligt war</li>
+</ul>
+<p>Eine solche Notiz ersetzt keine rechtliche Bewertung, macht aber Ihr Vorgehen später leichter erklärbar.</p>
+
+<h2>Schritt 6: Regelmäßig wiederholen</h2>
+<p>Theme-Updates, neue Plugins oder ein Relaunch können die externe Einbindung unbemerkt zurückbringen. Planen Sie deshalb nach jeder größeren Änderung eine kurze Kontrolle ein. Das kostet wenig Zeit und verhindert, dass ein bereits gelöstes Problem wieder auftritt.</p>
+
+<h2>Wenn doch ein Schreiben kommt</h2>
+<p>Haben Sie eine Abmahnung erhalten, unterschreiben Sie nichts vorschnell und holen Sie bei Zweifeln rechtlichen Rat ein. Dieser Beitrag ersetzt keine Rechtsberatung im Einzelfall.</p>
+
+<h2>Fazit</h2>
+<p>Um eine Google Fonts Abmahnung zu vermeiden, genügt es nicht, einmal ein Plugin zu aktivieren. Entscheidend ist der Ablauf: erkennen, lokal einbinden, auf Reste in Theme, Plugins und Cache prüfen und das Ergebnis festhalten. Wer diese Schritte regelmäßig durchgeht, senkt sein Risiko deutlich, ohne dass sich ein Ausschluss jeder Beanstandung versprechen ließe.</p>
+<p style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #eee"><a href="https://www.dsgvo-checken.de/blog">Weitere Artikel &rarr;</a></p>
+<footer style="margin-top:2rem;font-size:0.85rem;color:#666"><a href="https://www.dsgvo-checken.de/datenschutz">Datenschutz</a></footer>
+</body>
+</html>
