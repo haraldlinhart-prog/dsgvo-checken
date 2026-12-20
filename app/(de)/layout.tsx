@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import '../globals.css';
 import { SITE_URL } from '../i18n';
 
+import Pan21Counter from '../Pan21Counter';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Kostenloser DSGVO-Check für Ihre Website | dsgvo-checken.de',
@@ -22,7 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="de">
       {/* Bewusst kein Google Analytics: Die Seite würde sonst ihren eigenen DSGVO-Check nicht bestehen. */}
-      <body>{children}</body>
+      <body>{children}<Pan21Counter /></body>
     </html>
   );
 }
